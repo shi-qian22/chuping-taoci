@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wheel</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="c"></canvas>
+      <aside class="panel">
+        <h2>Studio</h2>
+        <label>Tool
+          <select id="tool">
+            <option value="push">Push in</option>
+            <option value="pull">Pull out</option>
+            <option value="smooth">Smooth</option>
+          </select>
+        </label>
+        <div class="swatches" id="swatches"></div>
+        <button id="kiln" type="button">Hand off to kiln robot</button>
+        <div class="bars">
+          <div>Heat <span id="heat-val">0%</span></div>
+          <div class="bar"><div id="heat" class="fill heat"></div></div>
+          <div>Crack risk <span id="crack-val">0%</span></div>
+          <div class="bar"><div id="crack" class="fill crack"></div></div>
+        </div>
+        <h3>Inventory</h3>
+        <ul id="inventory"></ul>
+      </aside>
+      <div id="hud" class="hud">Drag vertically on clay to shape · Wheel spins · Kiln fires pieces</div>
+      <div id="kiln-fx" class="kiln-fx hidden">Kiln robot accepting piece…</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
